@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love 🎂</title>
+<style>
+    html, body {
+        margin: 0;
+        height: 100%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(180deg, #ffd6e0, #ff9fb7);
+        overflow: hidden;
+    }
+    .container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        text-align: center;
+        color: #8b0d29;
+        padding: 20px;
+    }
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    }
+    p {
+        max-width: 800px;
+        font-size: 1.1em;
+        line-height: 1.6;
+        background: rgba(255,255,255,0.85);
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .signature {
+        margin-top: 20px;
+        font-weight: bold;
+        font-size: 1.2em;
+        color: #8b0d29;
+    }
+    .heart {
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: red;
+        transform: rotate(45deg);
+        animation: floatUp 6s infinite ease-in;
+    }
+    .heart::before, .heart::after {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background: red;
+        border-radius: 50%;
+    }
+    .heart::before {
+        top: -10px;
+        left: 0;
+    }
+    .heart::after {
+        left: -10px;
+        top: 0;
+    }
+    @keyframes floatUp {
+        0% {transform: translateY(0) rotate(45deg); opacity: 1;}
+        100% {transform: translateY(-800px) rotate(45deg); opacity: 0;}
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Happy Birthday, My Love 🎈</h1>
+    <p>Happy birthday baby sincerely from my heart I love you so much baby I love you and I crave your touch. 
+    I wish I was there to be with you on this beautiful day — you mean the world to me. 
+    I love you so much and deeply with all my heart. Crossing paths with you was one of the best things that happened to me; 
+    you inspired me to do a lot of things and I appreciate you for that. I will always love you forever and be there for you no matter what. 
+    I pray you live to see many beautiful years ahead and grow and age in wisdom and beauty. 
+    May all your wishes be granted, my love. 😍</p>
+    <div class="signature">Love, David</div>
+</div>
+<script>
+function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 5) + 's';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+}
+setInterval(createHeart, 400);
+</script>
+</body>
+</html>
